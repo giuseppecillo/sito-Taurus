@@ -17,18 +17,34 @@ export function SiteHeader() {
     { href: "/funzionalita", label: t.nav.funzionalita, id: "funzionalita" },
     { href: "/malattie", label: t.nav.malattie, id: "malattie" },
     { href: "/soluzioni", label: t.nav.soluzioni, id: "soluzioni" },
+    { href: "https://blog.taurusagsolution.com/", label: t.nav.blog, id: "blog", external: true },
   ];
 
   const nav = (cls: string) => (
     <nav aria-label={t.routes.pageNav} className={cls}>
       {links.map((l) => {
+        if (l.external) {
+          return (
+            <a
+              key={l.href}
+              href={l.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center justify-center rounded-full px-3 text-sm font-semibold transition-colors hover:bg-muted sm:px-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              style={{ color: NAVY }}
+              data-testid={`link-header-${l.id}`}
+            >
+              {l.label}
+            </a>
+          );
+        }
         const active = location === l.href;
         return (
           <Link
             key={l.href}
             href={l.href}
             aria-current={active ? "page" : undefined}
-            className="inline-flex min-h-[44px] flex-1 items-center justify-center rounded-full px-3 text-sm font-semibold transition-colors hover:bg-muted sm:flex-none sm:px-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            className="inline-flex min-h-[44px] items-center justify-center rounded-full px-3 text-sm font-semibold transition-colors hover:bg-muted sm:px-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             style={active ? { backgroundColor: `${GREEN}14`, color: GREEN } : { color: NAVY }}
             data-testid={`link-header-${l.id}`}
           >
@@ -63,7 +79,7 @@ export function SiteHeader() {
           ))}
         </div>
       </div>
-      {nav("grid grid-cols-2 sm:grid-cols-4 md:hidden items-center gap-1 border-t border-border px-2 py-1")}
+      {nav("flex flex-wrap md:hidden items-center justify-center gap-1 border-t border-border px-2 py-1")}
     </header>
   );
 }

@@ -8,6 +8,7 @@ export const translations = {
       funzionalita: "Funzionalità",
       malattie: "Malattie",
       soluzioni: "Soluzioni e piani",
+      blog: "Blog",
       richiediDemo: "Richiedi Demo",
       accediApp: "Accedi a Farm 2.0 VRT",
       accediNitro: "Accedi a NitroCrop NDVI",
@@ -203,6 +204,12 @@ export const translations = {
       mapCaption: "Mappa di variabilità reale + navigazione GPS in campo",
       mapDesc: "Il drone acquisisce dati multispettrali; Taurus 2.0 VRT individua gli hotspot di bassa vigoria e guida l'operatore via GPS fino alla posizione esatta in campo.",
     },
+    blog: {
+      badge: "Blog · Network",
+      title: "Approfondimenti e innovazione per l'agricoltura",
+      p: "Uno strumento di approfondimento sulle tematiche e sulle esigenze che affrontano le imprese agricole e sui principi alla base delle innovazioni tecnologiche: un network per tutti.",
+      cta: "Visita il blog",
+    },
     contact: {
       h2: "Contattaci per conoscere e soddisfare le esigenze della tua azienda e del tuo business.",
       p: "Parla con noi per capire come le nostre soluzioni possono rispondere alle necessità specifiche della tua realtà agricola, del tuo contoterzismo o della tua filiera.",
@@ -282,6 +289,7 @@ export const translations = {
       funzionalita: "Features",
       malattie: "Diseases",
       soluzioni: "Solutions and plans",
+      blog: "Blog",
       richiediDemo: "Request Demo",
       accediApp: "Open Farm 2.0 VRT",
       accediNitro: "Open NitroCrop NDVI",
@@ -477,6 +485,12 @@ export const translations = {
       mapCaption: "Real variability map + GPS field navigation",
       mapDesc: "The drone acquires multispectral data; Taurus 2.0 VRT identifies low-vigour hotspots and guides the operator via GPS to the exact position in the field.",
     },
+    blog: {
+      badge: "Blog · Network",
+      title: "Insights and innovation for agriculture",
+      p: "An in-depth resource exploring the topics and needs facing agricultural businesses and the principles behind technological innovations — a network for everyone.",
+      cta: "Visit the blog",
+    },
     contact: {
       h2: "Contact us to discover how we can meet the needs of your farm and your business.",
       p: "Talk to us to understand how our solutions can address the specific needs of your farm, your contracting business or your supply chain.",
@@ -556,6 +570,7 @@ export const translations = {
       funzionalita: "Funciones",
       malattie: "Enfermedades",
       soluzioni: "Soluciones y planes",
+      blog: "Blog",
       richiediDemo: "Solicitar demo",
       accediApp: "Abrir Farm 2.0 VRT",
       accediNitro: "Abrir NitroCrop NDVI",
@@ -750,6 +765,12 @@ export const translations = {
       hotspot: "Hotspot #2",
       mapCaption: "Mapa de variabilidad real + navegación GPS en campo",
       mapDesc: "El dron adquiere datos multiespectrales; Taurus 2.0 VRT identifica los hotspots de bajo vigor y guía al operador vía GPS hasta la posición exacta en el campo.",
+    },
+    blog: {
+      badge: "Blog · Network",
+      title: "Análisis e innovación para la agricultura",
+      p: "Una herramienta de profundización sobre las temáticas y necesidades que afrontan las empresas agrícolas y los principios que sustentan las innovaciones tecnológicas: un network para todos.",
+      cta: "Visitar el blog",
     },
     contact: {
       h2: "Contáctanos para conocer y satisfacer las necesidades de tu empresa y tu negocio.",
