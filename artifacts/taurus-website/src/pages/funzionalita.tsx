@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { ArrowRight, Tractor, Satellite } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Tractor, Satellite } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { useRouteMeta } from "@/hooks/use-route-meta";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -11,6 +11,24 @@ import { NitrocropDetails } from "@/components/NitrocropDetails";
 const GREEN = "#2d9b4e";
 const TEAL = "#0d9488";
 const NAVY = "#1e293b";
+
+const BLOG = {
+  it: {
+    title: "Come usare i software Taurus in campo",
+    text: "Nel blog di Taurus Agriculture Solution Srl trovi articoli e Mini-Webinar su come usare Farm 2.0 VRT e NitroCrop NDVI, dal monitoraggio delle colture alla pianificazione della concimazione.",
+    link: "Approfondisci sul blog Taurus",
+  },
+  en: {
+    title: "How to use Taurus software in the field",
+    text: "Explore articles and Mini-Webinars on the Taurus Agriculture Solution Srl blog about using Farm 2.0 VRT and NitroCrop NDVI, from crop monitoring to fertilization planning.",
+    link: "Explore the Taurus blog",
+  },
+  es: {
+    title: "Cómo usar el software de Taurus en el campo",
+    text: "En el blog de Taurus Agriculture Solution Srl encontrarás artículos y Mini-Webinars sobre cómo usar Farm 2.0 VRT y NitroCrop NDVI, desde el seguimiento de los cultivos hasta la planificación del abonado.",
+    link: "Más información en el blog de Taurus",
+  },
+};
 
 const DESCRIPTIONS = {
   it: "Esplora i moduli di Taurus 2.0 VRT e le funzionalità di NitroCrop NDVI per il confronto fenologico e il piano azotato.",
@@ -58,6 +76,19 @@ export default function Funzionalita() {
 
         <GroupIntro id="nitrocrop-group" icon={Satellite} color={TEAL} eyebrow={r.nitroEyebrow} title={r.nitroTitle} text={r.nitroP} count={r.nitroCount} />
         <NitrocropDetails />
+
+        <section aria-labelledby="blog-title" style={{ backgroundColor: "#eff8f3" }} className="py-10">
+          <div className="container mx-auto flex flex-col items-start gap-5 px-5 lg:flex-row lg:items-center lg:justify-between lg:px-12">
+            <div className="max-w-2xl">
+              <h2 id="blog-title" className="text-2xl font-bold" style={{ color: NAVY }}>{BLOG[lang].title}</h2>
+              <p className="mt-2 leading-relaxed text-slate-700">{BLOG[lang].text}</p>
+            </div>
+            <a href="https://blog.taurusagsolution.com/" target="_blank" rel="noopener noreferrer" data-testid="link-features-to-blog"
+              style={{ backgroundColor: "#12633e", maxWidth: "min(100%, 24rem)" }} className="inline-flex min-h-[48px] w-full shrink-0 items-center justify-center gap-2 rounded-full px-5 py-3 text-center font-semibold text-white transition-colors hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#12633e] sm:w-auto">
+              {BLOG[lang].link}<ArrowUpRight className="h-5 w-5 shrink-0" aria-hidden="true" />
+            </a>
+          </div>
+        </section>
 
         <section className="bg-white py-12">
           <div className="container mx-auto flex flex-col items-start gap-4 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-12">
