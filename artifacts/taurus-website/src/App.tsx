@@ -7,20 +7,25 @@ import Home from "@/pages/home";
 import Funzionalita from "@/pages/funzionalita";
 import Malattie from "@/pages/malattie";
 import Soluzioni from "@/pages/soluzioni";
-import { LanguageProvider } from "@/contexts/LanguageContext";
+import { BlogArrival } from "@/components/BlogArrival";
+import { LanguageProvider, useLanguage } from "@/contexts/LanguageContext";
 import { MotionConfig } from "framer-motion";
 
 const queryClient = new QueryClient();
 
 function Router() {
+  const { lang } = useLanguage();
   return (
-    <Switch>
-      <Route path="/" component={Home} />
-      <Route path="/funzionalita" component={Funzionalita} />
-      <Route path="/malattie" component={Malattie} />
-      <Route path="/soluzioni" component={Soluzioni} />
-      <Route component={NotFound} />
-    </Switch>
+    <>
+      <Switch>
+        <Route path="/" component={Home} />
+        <Route path="/funzionalita" component={Funzionalita} />
+        <Route path="/malattie" component={Malattie} />
+        <Route path="/soluzioni" component={Soluzioni} />
+        <Route component={NotFound} />
+      </Switch>
+      <BlogArrival lang={lang} />
+    </>
   );
 }
 
