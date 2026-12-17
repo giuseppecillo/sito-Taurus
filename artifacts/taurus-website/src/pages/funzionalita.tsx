@@ -7,6 +7,7 @@ import { GroupIntro } from "@/components/GroupIntro";
 import { FeatureShowcase } from "@/components/FeatureShowcase";
 import { FarmMachineryModule } from "@/components/FarmMachineryModule";
 import { NitrocropDetails } from "@/components/NitrocropDetails";
+import { BlogBanner } from "@/components/BlogBanner";
 
 const GREEN = "#2d9b4e";
 const TEAL = "#0d9488";
@@ -59,7 +60,9 @@ export default function Funzionalita() {
         <GroupIntro id="nitrocrop-group" icon={Satellite} color={TEAL} eyebrow={r.nitroEyebrow} title={r.nitroTitle} text={r.nitroP} count={r.nitroCount} />
         <NitrocropDetails />
 
-        <section className="bg-white py-12">
+        <BlogBanner variant="funzionalita" />
+
+        <section className="border-t border-border bg-white py-12">
           <div className="container mx-auto flex flex-col items-start gap-4 px-5 sm:flex-row sm:items-center sm:justify-between lg:px-12">
             <p className="text-lg font-semibold" style={{ color: NAVY }}>{r.teaserTitle}</p>
             <Link href="/soluzioni" className="inline-flex min-h-[48px] items-center gap-2 rounded-full px-6 font-semibold text-white transition-colors hover:opacity-90" style={{ backgroundColor: GREEN }} data-testid="link-features-to-plans">

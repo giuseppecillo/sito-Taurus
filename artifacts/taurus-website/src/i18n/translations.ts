@@ -208,7 +208,22 @@ export const translations = {
       badge: "Blog · Network",
       title: "Approfondimenti e innovazione per l'agricoltura",
       p: "Uno strumento di approfondimento sulle tematiche e sulle esigenze che affrontano le imprese agricole e sui principi alla base delle innovazioni tecnologiche: un network per tutti.",
+      prompt: "Per saperne di più, cerca il tuo problema o l'ambito di interesse.",
       cta: "Visita il blog",
+      pages: {
+        funzionalita: {
+          title: "Approfondisci moduli e tecnologie sul blog",
+          p: "Per saperne di più su mappe VRT, rilievi NDVI, irrigazione e gestione delle attività in campo, cerca sul blog il tuo problema o l'ambito di interesse.",
+        },
+        malattie: {
+          title: "Approfondisci la difesa delle colture sul blog",
+          p: "Per saperne di più su modelli previsionali, rischio fitosanitario e difesa delle colture, cerca sul blog il tuo problema o l'ambito di interesse.",
+        },
+        soluzioni: {
+          title: "Esigenze aziendali e innovazione sul blog",
+          p: "Per saperne di più sulle esigenze delle imprese agricole e sui principi alla base delle nostre soluzioni tecnologiche, cerca sul blog il tuo problema o l'ambito di interesse.",
+        },
+      },
     },
     contact: {
       h2: "Contattaci per conoscere e soddisfare le esigenze della tua azienda e del tuo business.",
@@ -489,7 +504,22 @@ export const translations = {
       badge: "Blog · Network",
       title: "Insights and innovation for agriculture",
       p: "An in-depth resource exploring the topics and needs facing agricultural businesses and the principles behind technological innovations — a network for everyone.",
+      prompt: "To learn more, search for your challenge or area of interest.",
       cta: "Visit the blog",
+      pages: {
+        funzionalita: {
+          title: "Explore modules and technologies on the blog",
+          p: "To learn more about VRT maps, NDVI readings, irrigation and field activity management, search the blog for your challenge or area of interest.",
+        },
+        malattie: {
+          title: "Explore crop protection topics on the blog",
+          p: "To learn more about forecasting models, plant health risks and crop protection, search the blog for your challenge or area of interest.",
+        },
+        soluzioni: {
+          title: "Farm needs and innovation on the blog",
+          p: "To learn more about the needs of agricultural businesses and the principles behind our technological solutions, search the blog for your challenge or area of interest.",
+        },
+      },
     },
     contact: {
       h2: "Contact us to discover how we can meet the needs of your farm and your business.",
@@ -770,7 +800,22 @@ export const translations = {
       badge: "Blog · Network",
       title: "Análisis e innovación para la agricultura",
       p: "Una herramienta de profundización sobre las temáticas y necesidades que afrontan las empresas agrícolas y los principios que sustentan las innovaciones tecnológicas: un network para todos.",
+      prompt: "Para saber más, busca tu problema o ámbito de interés.",
       cta: "Visitar el blog",
+      pages: {
+        funzionalita: {
+          title: "Profundiza en los módulos y tecnologías en el blog",
+          p: "Para saber más sobre mapas VRT, mediciones NDVI, riego y gestión de actividades en campo, busca en el blog tu problema o ámbito de interés.",
+        },
+        malattie: {
+          title: "Profundiza en la protección de cultivos en el blog",
+          p: "Para saber más sobre modelos de previsión, riesgo fitosanitario y protección de cultivos, busca en el blog tu problema o ámbito de interés.",
+        },
+        soluzioni: {
+          title: "Necesidades agrícolas e innovación en el blog",
+          p: "Para saber más sobre las necesidades de las empresas agrícolas y los principios detrás de nuestras soluciones tecnológicas, busca en el blog tu problema o ámbito de interés.",
+        },
+      },
     },
     contact: {
       h2: "Contáctanos para conocer y satisfacer las necesidades de tu empresa y tu negocio.",

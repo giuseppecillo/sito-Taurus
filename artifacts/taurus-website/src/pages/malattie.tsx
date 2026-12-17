@@ -4,6 +4,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { useRouteMeta } from "@/hooks/use-route-meta";
 import { SiteHeader } from "@/components/SiteHeader";
 import { LazyImage } from "@/components/LazyImage";
+import { BlogBanner } from "@/components/BlogBanner";
 import { THUMBNAILS } from "@/generated/thumbnails";
 
 const NAVY = "#1e293b";
@@ -96,6 +97,7 @@ export default function Malattie() {
             </motion.div>
           </div>
         </section>
+        <BlogBanner variant="malattie" />
       </main>
     </div>
   );

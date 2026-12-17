@@ -2,8 +2,6 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence, type Variants } from "framer-motion";
 import {
   ArrowRight,
-  BookOpen,
-  ExternalLink,
   Map,
   Leaf,
   Tractor,
@@ -29,6 +27,7 @@ import type { Lang } from "@/i18n/translations";
 import { LazyImage } from "@/components/LazyImage";
 import { THUMBNAILS } from "@/generated/thumbnails";
 import { nitrocropImageInfo } from "@/lib/nitrocrop-images";
+import { BlogBanner } from "@/components/BlogBanner";
 
 const fadeUp: Variants = {
   hidden: { opacity: 0, y: 30 },
@@ -855,37 +854,7 @@ export default function Home() {
         </section>
 
         {/* ─── BLOG EDITORIAL STRIP ─── */}
-        <section id="blog" aria-labelledby="blog-heading" className="scroll-mt-20 bg-white py-10 lg:py-14 border-t border-border">
-          <div className="container mx-auto px-5 lg:px-12">
-            <aside className="mx-auto max-w-4xl rounded-3xl border border-border bg-[#f7faf7] p-6 sm:p-8 lg:p-10">
-              <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
-                <div className="max-w-2xl">
-                  <div className="mb-3 inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-semibold tracking-wide" style={{ backgroundColor: `${GREEN}10`, borderColor: `${GREEN}30`, color: GREEN }}>
-                    <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
-                    <span>{t.blog.badge}</span>
-                  </div>
-                  <h2 id="blog-heading" className="mb-2 text-xl font-bold sm:text-2xl" style={{ color: NAVY }}>
-                    {t.blog.title}
-                  </h2>
-                  <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
-                    {t.blog.p}
-                  </p>
-                </div>
-                <a
-                  href="https://blog.taurusagsolution.com/auth"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border bg-white px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
-                  style={{ borderColor: GREEN, color: GREEN }}
-                  data-testid="link-blog-cta"
-                >
-                  <span>{t.blog.cta}</span>
-                  <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                </a>
-              </div>
-            </aside>
-          </div>
-        </section>
+        <BlogBanner variant="home" />
 
         {/* ─── CONTACT CTA ─── */}
         <section id="contact" className="py-16 lg:py-28 bg-white">

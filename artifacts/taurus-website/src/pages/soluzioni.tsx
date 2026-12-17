@@ -5,6 +5,7 @@ import { useRouteMeta } from "@/hooks/use-route-meta";
 import { SiteHeader } from "@/components/SiteHeader";
 import { GroupIntro } from "@/components/GroupIntro";
 import { FarmPlanCards, NitroPlanCards, PlansContactLine } from "@/components/PlanCards";
+import { BlogBanner } from "@/components/BlogBanner";
 
 const GREEN = "#2d9b4e";
 const TEAL = "#0d9488";
@@ -43,7 +44,9 @@ export default function Soluzioni() {
           <div className="container mx-auto px-5 lg:px-12"><NitroPlanCards /></div>
         </section>
 
-        <section className="bg-white py-12">
+        <BlogBanner variant="soluzioni" />
+
+        <section className="border-t border-border bg-white py-12">
           <p className="container mx-auto mb-2 px-5 text-base font-medium lg:px-12" style={{ color: NAVY }}>{t.plans.emailCta}</p>
           <div className="container mx-auto flex flex-col gap-5 px-5 lg:flex-row lg:items-center lg:justify-between lg:px-12">
             <PlansContactLine />
