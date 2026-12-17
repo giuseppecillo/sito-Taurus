@@ -17,7 +17,7 @@ export function SiteHeader() {
     { href: "/funzionalita", label: t.nav.funzionalita, id: "funzionalita" },
     { href: "/malattie", label: t.nav.malattie, id: "malattie" },
     { href: "/soluzioni", label: t.nav.soluzioni, id: "soluzioni" },
-    { href: "https://blog.taurusagsolution.com/", label: t.nav.blog, id: "blog", external: true },
+    { href: "https://blog.taurusagsolution.com/auth", label: t.nav.blog, id: "blog", external: true },
   ];
 
   const nav = (cls: string) => (

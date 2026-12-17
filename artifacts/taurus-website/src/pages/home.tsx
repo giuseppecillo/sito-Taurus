@@ -119,7 +119,7 @@ export default function Home() {
               { href: "/funzionalita", label: t.nav.funzionalita },
               { href: "/malattie",   label: t.nav.malattie    },
               { href: "/soluzioni",  label: t.nav.soluzioni   },
-              { href: "https://blog.taurusagsolution.com/", label: t.nav.blog, external: true }
+              { href: "https://blog.taurusagsolution.com/auth", label: t.nav.blog, external: true }
             ].map(({ href, label, external }) => (
               href.startsWith("/") ? (
                 <Link key={href} href={href} className="text-foreground/70 hover:text-primary transition-colors" data-testid={`link-nav-${href.slice(1)}`}>
@@ -229,7 +229,7 @@ export default function Home() {
                   { href: "/funzionalita", label: t.nav.funzionalita },
                   { href: "/malattie",   label: t.nav.malattie    },
                   { href: "/soluzioni",  label: t.nav.soluzioni   },
-                  { href: "https://blog.taurusagsolution.com/", label: t.nav.blog, external: true }
+                  { href: "https://blog.taurusagsolution.com/auth", label: t.nav.blog, external: true }
                 ].map(({ href, label, external }) => (
                   href.startsWith("/") ? (
                     <Link key={href} href={href} onClick={() => setMenuOpen(false)} className="py-3 px-2 text-base font-medium text-foreground/80 hover:text-primary border-b border-border last:border-0 transition-colors" data-testid={`link-mobile-nav-${href.slice(1)}`}>
@@ -872,7 +872,7 @@ export default function Home() {
                   </p>
                 </div>
                 <a
-                  href="https://blog.taurusagsolution.com/"
+                  href="https://blog.taurusagsolution.com/auth"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border bg-white px-5 py-2.5 text-sm font-semibold transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-primary"
@@ -919,7 +919,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
               <a
-                href="https://blog.taurusagsolution.com/"
+                href="https://blog.taurusagsolution.com/auth"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-medium hover:text-primary transition-colors"
